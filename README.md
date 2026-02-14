@@ -111,5 +111,3 @@ Si vous rencontrez des problèmes :
 4. Vérifiez que le bot est bien invité dans le canal
 
 ---
-
-Créé avec ❤️ en utilisant [Slack Bolt](https://slack.dev/bolt-js/)
