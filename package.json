@@ -1,0 +1,32 @@
+{
+  "name": "bot-slack-francais",
+  "version": "1.0.0",
+  "description": "Bot Slack intelligent créé avec Bolt Framework - Guide complet en français",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js",
+    "test": "echo \"Aucun test configuré pour le moment\" && exit 0"
+  },
+  "keywords": [
+    "slack",
+    "bot",
+    "slack-bot",
+    "bolt",
+    "français",
+    "automation"
+  ],
+  "author": "Votre Nom",
+  "license": "MIT",
+  "dependencies": {
+    "@slack/bolt": "^3.22.0",
+    "dotenv": "^16.6.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}
